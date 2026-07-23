@@ -4,5 +4,5 @@ jobs:
   hello:
     run-on: ubuntu-latest
     steps:
-       - name: Hello Step
-         run: echo"hi ashok"
+      - name: Hello Step
+        run: echo "hi ashok"
