@@ -1,0 +1,9 @@
+name: Git
+on: workflow_dispatch
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: build
+        run: echo "hello ashok"
+   
